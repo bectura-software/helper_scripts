@@ -2,11 +2,11 @@
 setlocal enabledelayedexpansion
 
 :: ============================================================
-:: FAYLNBYTE Software Engineering - Multi_Source_Zipper
+:: bectura Software - Multi_Source_Zipper
 :: ============================================================
 :: Description: Backup engine for multiple folders using Robocopy
-:: Author: FAYLNBYTE
-:: Version: 0.1.0
+:: Author: bectura Software
+:: Version: 0.0.0
 :: License: MIT
 :: ============================================================
 
@@ -35,12 +35,13 @@ reg add "HKCU\Console" /v VirtualTerminalLevel /t REG_DWORD /d 1 /f >nul 2>&1
 
 :: ASCII HEADER
 cls
-echo %B_CYAN%      ____ ___  __ __ _  ______  __  ________________ %RESET%
-echo %B_CYAN%     / __// _ \ \ \ / // / / _  \/  \/  /_  __/ __/  /%RESET%
-echo %B_CYAN%    / _/ / __ /  \  // _  / , _ / \  / /  / / / _/  / %RESET%
-echo %B_CYAN%   /_/  /_/ _/   /_//_//_/_/|_| /_/\_/  /_/ /___/ /_/%RESET%
-echo %GRAY%      ------------------------------------------------%RESET%
-echo %B_WHITE%      Multi_Source_Zipper v0.1.0 ^| Open Source%RESET%
+echo %B_CYAN%      __               __                       %RESET%
+echo %B_CYAN%     / /_  ___  _____ / /_ __  __  ___________  %RESET%
+echo %B_CYAN%    / __ \/ _ \/ ___// __// / / / / ___/ __ `/  %RESET%
+echo %B_CYAN%   / /_/ /  __/ /__ / /_ / /_/ / / /  / /_/ /   %RESET%
+echo %B_CYAN%  /_.___/\___/\___/ \__/ \__,_/_/ /   \__,_/    %RESET%
+echo %GRAY%  ------------------------------------------------%RESET%
+echo %B_WHITE%   Multi_Source_Zipper v0.0.0 ^| Open Source   %RESET%
 echo %GRAY%      License: MIT %RESET%
 echo.
 
@@ -101,5 +102,5 @@ if exist "%FINAL_DEST%" (
 
 :END
 echo.
-echo %B_CYAN%[FAYLNBYTE] Standby. Press any key to exit.%RESET%
+echo %B_CYAN%[bectura Software] Standby. Press any key to exit.%RESET%
 pause >nul
